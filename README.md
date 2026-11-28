@@ -56,7 +56,3 @@ mi nombre es **Diego Leo**, pero todos me dicen **Leo** (ya me acostumbré jaja)
 <p align="center">
   <img src="https://media.tenor.com/MFX4Mv4rJdQAAAAM/denji-chainsaw-man.gif" width="360" alt="Denji">
 </p>
-
-<p align="center">
-  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAC/denji-stare.gif" width="420" alt="Denji">
-</p>
