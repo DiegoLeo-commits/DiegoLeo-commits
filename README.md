@@ -16,8 +16,8 @@ mi nombre es **Diego Leo**, pero todos me dicen **Leo** (ya me acostumbré jaja)
 - si quieres escuchar música de otra forma, prueba **[InnerTify](https://innertify.cloud/android)** jaja
 
 <p align="center">
-  <img src="https://media.tenor.com/9zPgomaLjsUAAAAM/denji.gif" width="150" alt="Denji">
-  <img src="https://media.tenor.com/TndGgp72BgcAAAAM/chainsaw-man-denji.gif" width="150" alt="Denji">
+  <img src="https://media.tenor.com/9zPgomaLjsUAAAAC/denji.gif" width="150" alt="Denji">
+  <img src="https://media.tenor.com/TndGgp72BgcAAAAC/chainsaw-man-denji.gif" width="150" alt="Denji">
   <img src="https://media.tenor.com/YySVOXHNkS8AAAAM/chainsawman-denji.gif" width="150" alt="Denji">
 </p>
 
@@ -58,5 +58,5 @@ mi nombre es **Diego Leo**, pero todos me dicen **Leo** (ya me acostumbré jaja)
 </p>
 
 <p align="center">
-  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAM/denji-stare.gif" width="420" alt="Denji">
+  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAC/denji-stare.gif" width="420" alt="Denji">
 </p>
