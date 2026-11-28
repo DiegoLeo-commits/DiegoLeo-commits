@@ -1,4 +1,4 @@
-# Hola, soy Leo <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="50" style="display: inline-block; transform: translateY(4px);">
+# Hola, soy Leo <img src="https://media.tenor.com/5K-osK9Q1z0AAAAC/denji-csm-chainsawman.gif" width="56" style="display: inline-block; transform: translateY(4px);">
 
 ### 📱 Desarrollador Android | Kotlin, Jetpack Compose & Producto
 
@@ -6,7 +6,7 @@
   Mi nombre es <strong>Diego Leo</strong>, pero desde hace tiempo todos me dicen <strong>Leo</strong>. Construyo <strong>InnerTify</strong>, un reproductor de música para Android y Android TV: catálogo de Spotify, streaming de YouTube, letras sincronizadas, descargas y una interfaz hecha en <strong>Compose</strong> de arriba abajo. También mantengo la web pública, la documentación y la infraestructura del proyecto.
 </div>
 </br>
-<img align='right' src='https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif' width='240'>
+<img align='right' src='https://media.tenor.com/9TCYYMfVlYAAAAAC/denji-chainsaw-man.gif' width='240'>
 
 ### 🎧 Un poco sobre mí
 
@@ -40,32 +40,11 @@
   <a href="https://innertify.cloud" target="_blank">
     <img src="https://img.shields.io/badge/InnerTify-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="InnerTify">
   </a>
-  <a href="mailto:diegoleo250309@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://github.com/DiegoLeo-commits" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
   <a href="https://innertify.cloud/docs" target="_blank">
     <img src="https://img.shields.io/badge/Documentación-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentación">
   </a>
 </div>
 
-### 📊 Contribuciones y estadísticas
-
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="200" style="max-width: 100%;"
-         src="https://github-readme-stats.vercel.app/api?username=DiegoLeo-commits&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/anuraghazra/convoychat">
-    <img height="200" style="max-width: 100%;"
-         src="https://github-readme-stats.vercel.app/api/top-langs?username=DiegoLeo-commits&layout=compact&langs_count=8&card_width=361&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/DiegoLeo-commits">
-    <img src="https://streak-stats.demolab.com?user=DiegoLeo-commits&theme=tokyonight&hide_border=true" height="200" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAC/denji-stare.gif" width="480" alt="Denji">
+</p>
