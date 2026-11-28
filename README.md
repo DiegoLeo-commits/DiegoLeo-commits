@@ -1,23 +1,27 @@
-# Hola, soy Leo <img src="https://media.tenor.com/5K-osK9Q1z0AAAAC/denji-csm-chainsawman.gif" width="56" style="display: inline-block; transform: translateY(4px);">
+# hola, soy Leo <img src="https://media.giphy.com/media/9dlzUp4VirTVKynyu9/200w.webp" width="48" style="display: inline-block; transform: translateY(6px);">
 
-### 📱 Desarrollador Android | Kotlin, Jetpack Compose & Producto
+### desarrollador android · kotlin, jetpack compose y producto
 
-<div style="margin-top: 10px;">
-  Mi nombre es <strong>Diego Leo</strong>, pero desde hace tiempo todos me dicen <strong>Leo</strong>. Construyo <strong>InnerTify</strong>, un reproductor de música para Android y Android TV: catálogo de Spotify, streaming de YouTube, letras sincronizadas, descargas y una interfaz hecha en <strong>Compose</strong> de arriba abajo. También mantengo la web pública, la documentación y la infraestructura del proyecto.
-</div>
-</br>
-<img align='right' src='https://media.tenor.com/9TCYYMfVlYAAAAAC/denji-chainsaw-man.gif' width='240'>
+mi nombre es **Diego Leo**, pero todos me dicen **Leo** (ya me acostumbré jaja). ando construyendo **InnerTify**, un reproductor de música para android y android tv: catálogo de spotify, streaming de youtube, letras sincronizadas, descargas y una UI hecha en **Compose** de arriba abajo. de paso también mantengo la web, la documentación y la infra del proyecto.
 
-### 🎧 Un poco sobre mí
+<img align='right' src='https://media.tenor.com/NJdS_8BsQawAAAAM/denji-chainsawman.gif' width='220'>
 
-- 📱 &nbsp; Ahora mismo trabajando en **InnerTify** para Android y Android TV, y en su web **[innertify.cloud](https://innertify.cloud)**
-- 🎼 &nbsp; UI 100% **Jetpack Compose**, con **Hilt** para inyección de dependencias y **Media3** para el motor de audio
-- 🖥️ &nbsp; Llevando el reproductor también al **escritorio** con Kotlin
-- 🌐 &nbsp; Web y servidor ligero con **Node.js**, **HTML/CSS/JS** y despliegue con **Docker** en **Render**
-- 💬 &nbsp; Pregúntame por **Kotlin**, **Jetpack Compose**, **Media3** y **arquitectura Android**
-- 🎵 &nbsp; ¿Buscas un reproductor distinto? Prueba **[InnerTify](https://innertify.cloud/android)**
+### un poco sobre mí
 
-### 🛠️ Lenguajes y herramientas
+- ahora mismo estoy con **InnerTify** para android y android tv, y con la web en **[innertify.cloud](https://innertify.cloud)**
+- la UI es 100% **Jetpack Compose**, con **Hilt** para las dependencias y **Media3** para el audio
+- también ando llevando el reproductor al **escritorio** con kotlin
+- la web y el servidor van con **Node.js**, **HTML/CSS/JS**, **Docker** y **Render**
+- pregúntame por **Kotlin**, **Compose**, **Media3** o arquitectura android, sin miedo
+- si quieres escuchar música de otra forma, prueba **[InnerTify](https://innertify.cloud/android)** jaja
+
+<p align="center">
+  <img src="https://media.tenor.com/9zPgomaLjsUAAAAM/denji.gif" width="150" alt="Denji">
+  <img src="https://media.tenor.com/TndGgp72BgcAAAAM/chainsaw-man-denji.gif" width="150" alt="Denji">
+  <img src="https://media.tenor.com/YySVOXHNkS8AAAAM/chainsawman-denji.gif" width="150" alt="Denji">
+</p>
+
+### lo que uso <img src="https://media.giphy.com/media/AP5bzIaYAJ7bksNTlo/200w.webp" width="56" style="display: inline-block; transform: translateY(8px);">
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="44" height="44" alt="Kotlin" title="Kotlin">&nbsp;
@@ -28,9 +32,9 @@
   <img src="https://cdn.simpleicons.org/c/A8B9CC" width="44" height="44" alt="C" title="C">
 </p>
 
-### 📬 Hablemos
+### hablemos
 
-<div style="display: flex; gap: 8px; flex-wrap: wrap;">
+<p>
   <a href="https://wa.me/584128253701" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
@@ -43,8 +47,16 @@
   <a href="https://innertify.cloud/docs" target="_blank">
     <img src="https://img.shields.io/badge/Documentación-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentación">
   </a>
-</div>
+</p>
 
 <p align="center">
-  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAC/denji-stare.gif" width="480" alt="Denji">
+  <img src="https://media.tenor.com/LmmOmsLOKusAAAAM/denji-chainsaw-man.gif" width="240" alt="Denji">
+</p>
+
+<p align="center">
+  <img src="https://media.tenor.com/MFX4Mv4rJdQAAAAM/denji-chainsaw-man.gif" width="360" alt="Denji">
+</p>
+
+<p align="center">
+  <img src="https://media.tenor.com/wbj_EQM2sUYAAAAM/denji-stare.gif" width="420" alt="Denji">
 </p>
